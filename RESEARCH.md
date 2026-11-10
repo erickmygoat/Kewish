@@ -247,9 +247,22 @@ words *are* numbers:
 Word pairs are chosen to have equal values where the symmetry needs them:
 SHADOWS = CABAL = 341, BUFFERS = MOURNFUL = 199, CARNAL = ANALOG = 320.
 
-**[V] A circulating claim that is false.** It is sometimes said that
-"3301 minus each entry of the 3301 square is prime". Of its 13 distinct values,
-only one complement (3301 − 278 = 3023) is prime. (`scripts/magic_square.py`)
+**[V] "3301 minus each number is prime" — true, about a different grid.**
+This claim refers to the 4×4 number grid at the start of main-book page 15
+(one of the unsolved pages), not to the magic square. There it holds for all
+12 numbers in the top three rows:
+
+```
+3258 3222 3152 3038      3301 − x =   43   79  149  263   all prime
+3278 3299 3298 2838                   23    2    3  463   all prime
+3288 3294 3296 2472                   13    7    5  829   all prime
+4516 1206  708 1820      (fourth row breaks the pattern)
+```
+
+Several of those complements (2, 3, 5, 7, 13, 23, 43, 79) are themselves
+Gematria Primus rune values. **Correction:** an earlier version of this file
+called the claim false. It had tested it on the 3301 magic square, where only
+1 of 13 complements is prime; that was the wrong grid. (`scripts/magic_square.py`)
 
 ---
 

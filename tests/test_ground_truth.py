@@ -166,6 +166,15 @@ def test_three_magic_squares():
     assert lines(SQUARE_7) == {1033}
 
 
+def test_page15_grid_complements_are_prime():
+    """'3301 minus each number is prime' holds for the top three rows of the
+    4x4 grid on main-book page 15 (and is NOT a property of the magic square)."""
+    from magic_square import GRID_PAGE15, SQUARE_5
+    from lp import gematria as g
+    assert all(g.is_prime(3301 - v) for row in GRID_PAGE15[:3] for v in row)
+    assert sum(g.is_prime(3301 - v) for row in SQUARE_5 for v in set(row)) < 5
+
+
 def test_2013_parable_numbers():
     """The Parable printed with 761.mp3: each line sums to a prime and their
     product is the number Cicada attached to it; the mp3's title sums to 761."""

@@ -52,6 +52,17 @@ def words_to_numbers(grid):
             for row in grid]
 
 
+# The 4x4 number grid at the start of main-book page 15 (an unsolved page),
+# as transcribed in relikd/LiberPrayground pages/p15-22.txt. "3301 minus each
+# number is prime" is a claim about THIS grid, not about the magic squares.
+GRID_PAGE15 = [
+    [3258, 3222, 3152, 3038],
+    [3278, 3299, 3298, 2838],
+    [3288, 3294, 3296, 2472],
+    [4516, 1206, 708, 1820],
+]
+
+
 # The SHA-512 hash quoted on the "An End" page. The page that hashes to this
 # has never been found -- it is the puzzle's outstanding open bounty.
 AN_END_HASH = ('36367763ab73783c7af284446c59466b4cd653239a311cb7116d4618'
@@ -102,6 +113,17 @@ def main():
     for v in vals:
         c = 3301 - v
         print(f'    3301 - {v:4d} = {c:4d}   prime: {g.is_prime(c)}')
+    print()
+
+    print('4x4 grid on main-book page 15: 3301 - x')
+    for row in GRID_PAGE15:
+        comp = [3301 - v for v in row]
+        flags = ['prime' if c > 1 and g.is_prime(c) else ('-' if c < 2 else 'not prime')
+                 for c in comp]
+        print('  ' + '  '.join(f'{c:6d} {f:9s}' for c, f in zip(comp, flags)))
+    top = [3301 - v for r in GRID_PAGE15[:3] for v in r]
+    print(f'  top three rows: {sum(g.is_prime(c) for c in top)}/12 prime '
+          '(the claim is about this grid, not the magic squares)')
     print()
 
     print('"An End" hash')
