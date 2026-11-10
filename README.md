@@ -62,7 +62,9 @@ python3 -I scripts/sacred_battery.py        # theme-derived keystreams, skip-awa
 
 **Every idea tried so far, and its status, is in [HYPOTHESES.md](HYPOTHESES.md).**
 **How the solved pages were broken, and the book's recurring themes, are in
-[THEMES.md](THEMES.md).**
+[THEMES.md](THEMES.md).** **Every solved page, decrypted, with a step-by-step
+worked example, is in [SOLVED_PAGES.md](SOLVED_PAGES.md)**
+(regenerate with `python3 -I scripts/solved_pages.py`).
 
 For the full 2012-2017 primary archive (~1.3 GB, only needed for
 [RESEARCH.md](RESEARCH.md)'s sources, not for any analysis):

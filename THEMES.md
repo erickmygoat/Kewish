@@ -31,6 +31,11 @@ and CIRCUMFERENCE. **Every key used in the solved pages was announced in
 plain English before it was needed.** The totient key was announced inside
 the book itself.
 
+**[R]** The pattern held beyond the book pages too. A small image hidden in
+the WELCOME page was encrypted with a running key made of the WELCOME page's
+own opening words, "WELCOME PILGRIM TO THE". It decrypted to the address of
+the next onion.
+
 **[R]** Some pages were gated. Solvers had to submit "the three magic squares"
 (§3) to a Cicada server before the encrypted koan (107.jpg, 167.jpg) was
 released. The 2014 write-up describes the koan's break: frequency analysis
@@ -47,8 +52,11 @@ unchanged.
 - **Within → emergence.** *"JOURNEY DEEP WITHIN AND YOU WILL ARRIVE OUTSIDE."*
   *"LIKE THE INSTAR, IT IS ONLY THROUGH GOING WITHIN THAT WE MAY EMERGE."*
   *"FIND THE DIVINITY WITHIN AND EMERGE."* *"DISCOVER TRUTH INSIDE
-  YOURSELF."* [R] The community wiki calls the first chapter *Intus* (Latin,
-  "within"); I couldn't trace that title to a primary source.
+  YOURSELF."* [R] The first chapter is titled *Intus*, Latin for "within". The
+  2014 write-up lists *Intus* as one of three images ("Liber Primus", "Intus",
+  "Runes") in the second onion. The index places it as book page 2, between
+  the Warning and WELCOME. (An earlier version of this file said the title
+  couldn't be traced to a primary source; it can.)
 - **The circumference is the self that must be shed.** *"THE I IS THE VOICE OF
   THE CIRCUMFERENCE."* *"THE CIRCUMFERENCE PRACTICES THREE BEHAVIORS WHICH
   CAUSE THE LOSS OF DIVINITY"* — consumption, preservation, adherence. *"WE

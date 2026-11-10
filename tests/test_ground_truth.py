@@ -197,6 +197,22 @@ def test_skip_decoder_recovers_text_and_naive_decode_fails():
     assert sum(a == b for a, b in zip(naive, plain)) / len(plain) < 0.5
 
 
+def test_solved_pages_document_generates():
+    """The SOLVED_PAGES.md generator re-derives every page and asserts each
+    worked step; it must run clean and cover all nine pages."""
+    import subprocess
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        out = os.path.join(d, 'SOLVED.md')
+        subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts', 'solved_pages.py'),
+                        '--sources', SOURCES, '--out', out, '--pages-dir', d], check=True,
+                       capture_output=True)
+        text = open(out, encoding='utf-8').read()
+        assert text.count('\n## ') >= 11          # glance + alphabet + 9 pages
+        assert 'WELCOME PILGRIM TO THE' in text
+        assert len([f for f in os.listdir(d) if f.endswith('.txt')]) == 9
+
+
 if __name__ == '__main__':
     fns = [v for k, v in sorted(globals().items()) if k.startswith('test_')]
     failed = 0
